@@ -57,6 +57,7 @@ const projects = [
     ],
     images: [
       "assets/projects/liberty.png",
+      "assets/projects/Liberty1.png",
       "assets/projects/Liberty2.png",
     ],
   },
@@ -193,6 +194,30 @@ const projects = [
       "assets/projects/RAG-supabase-schema.png",
     ],
   },
+  {
+    title: "Appointment Lifecycle Automation (GoHighLevel)",
+    description:
+      "Demonstration build for a fictional company, Cera Automation Agency, built in a fresh GoHighLevel sub-account to tackle two problems: no-shows and leads going cold after booking. The foundation was set up from scratch: custom fields, categorized tags, a five-stage Consultation Pipeline, and a booking calendar with a custom form and consent checkbox. Four workflows then run the lifecycle. When a lead books, they are tagged, added to the pipeline, and sent a confirmation email, and the team is notified. Reminders go out 1 day and 1 hour before the appointment unless the lead has cancelled, and the opportunity moves to Confirmed. When an appointment is marked No Show, the contact record and pipeline stage update, a reschedule email goes out, and the team is alerted. When it is marked Showed, the opportunity moves to Completed, a follow-up email goes out an hour later and a review request a day after that, and the opportunity moves to Follow-Up. When a lead cancels, their tags, status, and opportunity update, they receive a rebooking email, and the team is alerted. Marking attendance in the calendar is the only manual step. Built within a 14-day GoHighLevel trial, so it is email-only and uses GoHighLevel's default sending domain. It runs as a working demonstration rather than a production service.",
+    TechStack: [
+      { name: "GoHighLevel Workflows", icon: "assets/images/gohighlevel-icon-dark-bg.jpg" },
+      { name: "Calendars & Booking Forms", icon: "assets/images/gohighlevel-icon-dark-bg.jpg" },
+      { name: "Pipelines & Opportunities", icon: "assets/images/gohighlevel-icon-dark-bg.jpg" },
+      { name: "Custom Fields & Tags", icon: "assets/images/gohighlevel-icon-dark-bg.jpg" },
+    ],
+    images: [
+      "assets/projects/GHL-cover.png",
+      "assets/projects/GHL-canvas-1-booking.png",
+      "assets/projects/GHL-canvas-2-noshow.png",
+      "assets/projects/GHL-canvas-3-showed.png",
+      "assets/projects/GHL-canvas-4-cancelled.png",
+      "assets/projects/GHL-booking-page.png",
+      "assets/projects/GHL-booking-form.png",
+      "assets/projects/GHL-email-confirmation.png",
+      "assets/projects/GHL-contact-thread.png",
+      "assets/projects/GHL-contact-fields.png",
+      "assets/projects/GHL-log-booking.png",
+    ],
+  },
 ];
 
 let currentSlideIndex = 0;
@@ -201,8 +226,9 @@ let currentSlideIndex = 0;
 // "index" points into the projects array above (the modal uses it).
 // To add a project: add it to `projects`, then add one line here.
 const galleryItems = [
-  // Order: Meta Ads first, then Make.com, then n8n (RAG first), then Zapier
+  // Order: Meta Ads first, then GoHighLevel, then Make.com, then n8n (RAG first), then Zapier
   { index: 0, client: "Music Marketing Agency Client", title: "Meta Ads to Monday.com Data Pipeline", blurb: "Daily ETL pipeline that extracts Meta Ads data and loads it into live reports." },
+  { index: 7, client: "Personal Project", title: "Appointment Lifecycle Automation (GoHighLevel)", blurb: "Booking, reminders, no-show recovery, follow-up, and cancellations run by four GoHighLevel workflows." },
   { index: 3, client: "Personal Expense Tracker", title: "Budget-Aware Expense Tracker with Telegram, OpenAI & Google Sheets", blurb: "Chat-based expense logging with live budget tracking, undo and delete commands, and a monthly emailed report." },
   { index: 1, client: "Messenger Automation Workflow", title: "Oas Volleyball Alliance Messenger Assistant", blurb: "Automated autoreply workflow that logs messages and organizes conversation data." },
   { index: 6, client: "Personal Project", title: "RAG Support Chatbot with Source Citations & Human Handoff", blurb: "Answers only from company documents, cites its sources, and emails the team when it cannot answer." },
@@ -392,6 +418,22 @@ const projectExtras = {
       "Knowledge base: source PDFs in Google Drive",
       "Supabase documents table: question-based chunks with source metadata and embeddings",
       "Supabase schema: documents (vector store) and chat_logs (monitoring)",
+    ],
+  },
+  7: {
+    stats: [{ value: "4", label: "Workflows" }, { value: "5-stage", label: "Pipeline" }, { value: "24h + 1h", label: "Reminders" }],
+    captions: [
+      "Four published workflows and the Consultation Pipeline",
+      "Workflow 1: booking, confirmation, then reminders 1 day and 1 hour before",
+      "Workflow 2: no-show recovery with a reschedule email and team alert",
+      "Workflow 3: showed, follow-up email, and review request",
+      "Workflow 4: cancellation handling with a rebooking email",
+      "Booking page for the 30-minute consultation",
+      "Booking form with custom fields and a consent checkbox",
+      "Confirmation email sent at booking",
+      "Contact timeline: emails sent and pipeline moves",
+      "Appointment Data fields kept current by the workflows",
+      "Execution log: tag swap, field update, pipeline move, and reminders",
     ],
   },
 };
