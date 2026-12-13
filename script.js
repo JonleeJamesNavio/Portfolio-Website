@@ -57,7 +57,6 @@ const projects = [
     ],
     images: [
       "assets/projects/liberty.png",
-      "assets/projects/Liberty1.png",
       "assets/projects/Liberty2.png",
     ],
   },
@@ -194,10 +193,10 @@ const projects = [
       "assets/projects/RAG-supabase-schema.png",
     ],
   },
-  {
+    {
     title: "Appointment Lifecycle Automation (GoHighLevel)",
     description:
-      "Demonstration build for a fictional company, Cera Automation Agency, built in a fresh GoHighLevel sub-account to tackle two problems: no-shows and leads going cold after booking. The foundation was set up from scratch: custom fields, categorized tags, a five-stage Consultation Pipeline, and a booking calendar with a custom form and consent checkbox. Four workflows then run the lifecycle. When a lead books, they are tagged, added to the pipeline, and sent a confirmation email, and the team is notified. Reminders go out 1 day and 1 hour before the appointment unless the lead has cancelled, and the opportunity moves to Confirmed. When an appointment is marked No Show, the contact record and pipeline stage update, a reschedule email goes out, and the team is alerted. When it is marked Showed, the opportunity moves to Completed, a follow-up email goes out an hour later and a review request a day after that, and the opportunity moves to Follow-Up. When a lead cancels, their tags, status, and opportunity update, they receive a rebooking email, and the team is alerted. Marking attendance in the calendar is the only manual step. Built within a 14-day GoHighLevel trial, so it is email-only and uses GoHighLevel's default sending domain. It runs as a working demonstration rather than a production service.",
+      "Built in GoHighLevel to reduce no-shows and stop leads going cold after booking. When a lead books, they are tagged, added to a five-stage pipeline, and sent a confirmation email, then get reminders 1 day and 1 hour before the appointment. If they no-show, they get a reschedule email. If they show, they get a follow-up email and a review request. If they cancel, they get a rebooking email. The team is alerted on bookings, no-shows, and cancellations. Marking attendance in the calendar is the only manual step.",
     TechStack: [
       { name: "GoHighLevel Workflows", icon: "assets/images/gohighlevel-icon-dark-bg.jpg" },
       { name: "Calendars & Booking Forms", icon: "assets/images/gohighlevel-icon-dark-bg.jpg" },
