@@ -690,6 +690,16 @@ html[data-theme="dark"] .icon-moon {
   flex-shrink: 0;
 }
 
+/* OpenAI glyph is black: flip to white in dark mode */
+html[data-theme="dark"] .stack-tool img[src*="openai"] {
+  filter: invert(1);
+}
+
+/* GoHighLevel is a JPG with a dark background: round it so it reads as an app icon */
+.stack-tool img[src*="gohighlevel"] {
+  border-radius: 6px;
+}
+
 /* How I Work */
 .how-i-work {
   margin-top: 4.5rem;

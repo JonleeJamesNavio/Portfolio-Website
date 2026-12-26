@@ -583,10 +583,36 @@ function showContactTab(tab) {
   }
 }
 
-function handleSubmit(event) {
+// Messages are emailed through FormSubmit (formsubmit.co).
+const CONTACT_EMAIL = "naviojonleejames@gmail.com";
+
+async function handleSubmit(event) {
   event.preventDefault();
-  alert("Thank you for your message! I will get back to you soon.");
-  event.target.reset();
+  const form = event.target;
+  const button = form.querySelector('button[type="submit"]');
+  const data = Object.fromEntries(new FormData(form));
+  data._subject = "New portfolio message from " + data.name;
+
+  button.disabled = true;
+  button.textContent = "Sending...";
+
+  try {
+    const res = await fetch("https://formsubmit.co/ajax/" + CONTACT_EMAIL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify(data),
+    });
+    const result = await res.json();
+    if (!res.ok || String(result.success) !== "true") throw new Error(result.message);
+    alert("Thank you! Your message was sent.");
+    form.reset();
+  } catch (error) {
+    console.error(error);
+    alert("Sorry, your message didn't send. Please email " + CONTACT_EMAIL);
+  } finally {
+    button.disabled = false;
+    button.textContent = "Send Message";
+  }
 }
 
 window.addEventListener("load", () => {
