@@ -49,11 +49,6 @@ const projects = [
       { name: "Monday.com", icon: "assets/images/monday.svg" },
       { name: "Google Sheets", icon: "assets/images/googlesheet.svg" },
       { name: "Meta API", icon: "assets/images/meta.webp" },
-      { name: "Claude AI", icon: "assets/images/claude-color.webp" },
-      {
-        name: "OpenAI",
-        icon: "assets/images/openai.svg",
-      },
     ],
     images: [
       "assets/projects/liberty.png",
@@ -69,7 +64,6 @@ const projects = [
       { name: "Messenger", icon: "assets/images/messenger.svg" },
       { name: "Telegram", icon: "assets/images/telegram.svg" },
       { name: "Meta API", icon: "assets/images/meta.webp" },
-      { name: "Claude AI", icon: "assets/images/claude-color.webp" },
       {
         name: "OpenAI",
         icon: "assets/images/openai.svg",
@@ -95,7 +89,6 @@ const projects = [
         name: "OpenAI",
         icon: "assets/images/openai.svg",
       },
-      { name: "Claude AI", icon: "assets/images/claude-color.webp" },
     ],
     images: ["assets/projects/Calendar Agent.png"],
   },
@@ -121,14 +114,13 @@ const projects = [
   {
     title: "Messenger Food Order Assistant",
     description:
-      "Transformed manual order processing into an automated system that handles customer inquiries, validates business hours and inventory, and maintains organized order records with instant staff notifications.",
+      "An AI ordering assistant for a restaurant. It reads Tagalog and Bikol messages, detects orders, extracts items and quantities, checks business hours and inventory, keeps order records, and flags unclear orders to the owner on Telegram. Still in use, saving an estimated 2–3 hours a day of manual replying, listing, and totaling.",
     TechStack: [
       { name: "n8n", icon: "assets/images/n8n-color.webp" },
       { name: "Messenger", icon: "assets/images/messenger.svg" },
       { name: "Telegram", icon: "assets/images/telegram.svg" },
       { name: "Google Sheets", icon: "assets/images/googlesheet.svg" },
       { name: "Meta API", icon: "assets/images/meta.webp" },
-      { name: "Claude AI", icon: "assets/images/claude-color.webp" },
       {
         name: "OpenAI",
         icon: "assets/images/openai.svg",
@@ -168,7 +160,7 @@ const projects = [
   {
     title: "RAG Support Chatbot with Source Citations & Human Handoff",
     description:
-      "Demonstration build for a fictional company, self-hosted with n8n on Docker. A support assistant that answers only from a company's own documents and names the sources it used. When the answer is not in the documents, it says so and emails the team, with a daily cap and no repeat alerts for the same question. The PDF knowledge base in Google Drive keeps itself current: new and edited files are cleaned, split into question-and-answer chunks, embedded with Gemini, and stored in Supabase, while deleted files are removed on a schedule. Follow-up questions are rewritten into standalone queries, a backup model and a friendly fallback reply cover AI outages, and every chat is logged. Built around a fictional company, Cera Automation Agency. Self-hosted on Docker and built within free-tier AI limits, so it runs as a working demonstration rather than a production service.",
+      "Demonstration build for a fictional company, self-hosted with n8n on Docker. A support assistant that answers only from a company's own documents and names the sources it used. When the answer is not in the documents, it says so and emails the team, with a daily cap and no repeat alerts for the same question. The PDF knowledge base in Google Drive keeps itself current: new and edited files are cleaned, split into question-and-answer chunks, embedded with Gemini, and stored in Supabase, while deleted files are removed on a schedule. Follow-up questions are rewritten into standalone queries, a backup model and a friendly fallback reply cover AI outages, and every chat is logged. Fixed 4x duplicated answers by merging the retrieved chunks. Built around a fictional company, Cera Automation Agency. Self-hosted on Docker and built within free-tier AI limits, so it runs as a working demonstration rather than a production service.",
     TechStack: [
       { name: "n8n", icon: "assets/images/n8n-color.webp" },
       { name: "Docker", icon: "assets/images/docker.svg" },
