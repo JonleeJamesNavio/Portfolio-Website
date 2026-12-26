@@ -58,7 +58,7 @@ const projects = [
   {
     title: "Oas Volleyball Alliance Messenger Assistant",
     description:
-      "Saved time and improved communication quality by automating replies, organizing conversations, and logging messages into structured records.",
+      "A Messenger assistant for Oas Volleyball Alliance, used mostly by players and parents asking about the training schedule, how to join, what to bring, and age requirements. It replies automatically, logs each conversation, and messages the owner on Telegram when it cannot answer. Still in use, saving about an hour a day.",
     TechStack: [
       { name: "Make.com", icon: "assets/images/make-color.webp" },
       { name: "Messenger", icon: "assets/images/messenger.svg" },
@@ -369,7 +369,12 @@ document
 // stats: up to 3 { value, label } tiles. captions: one per image, in order (optional).
 const projectExtras = {
   0: { stats: [{ value: "Daily", label: "ETL run" }, { value: "5–8 hrs", label: "Saved weekly" }, { value: "Live", label: "Reports" }] },
-  1: { stats: [{ value: "Auto", label: "Replies" }, { value: "Logged", label: "Messages" }, { value: "Organized", label: "Conversations" }] },
+  1: { stats: [{ value: "~1 hr", label: "Saved daily" }, { value: "Auto", label: "Replies" }, { value: "Telegram", label: "Owner handoff" }], captions: [
+      "",
+      "Welcome message listing what people can ask about",
+      "Training schedule, location, fee, and what to bring",
+      "Reassuring reply to someone joining on their own",
+    ] },
   2: { stats: [{ value: "24/7", label: "Always on" }, { value: "3", label: "Calendar actions" }, { value: "Memory", label: "Conversation context" }] },
   3: {
     stats: [{ value: "2", label: "Scenarios" }, { value: "7", label: "Chat intents" }, { value: "Monthly", label: "Email report" }],
