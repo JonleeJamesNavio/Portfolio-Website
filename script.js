@@ -43,7 +43,7 @@ const projects = [
   {
     title: "Meta Ads to Monday.com Data Pipeline",
     description:
-      "Problem: Ad campaign results had to be collected and entered into reports by hand.\n\nWhat I built: A daily Make.com pipeline that pulls Meta Ads data through the API, calculates performance metrics, and loads them into live reports.\n\nResult: Saves 5–8 staff-hours a week and removes manual data entry.",
+      "Problem: Ad campaign results had to be collected and entered into reports by hand.\n\nWhat I built: A daily Make.com pipeline that pulls Meta Ads data through the API, calculates performance metrics, and loads them into live reports.\n\nResult: Saves 5–8 staff-hours a week, removes manual data entry, and makes it easier to track ads and make decisions.",
     TechStack: [
       { name: "Make.com", icon: "assets/images/make-color.webp" },
       { name: "Monday.com", icon: "assets/images/monday.svg" },
@@ -58,7 +58,7 @@ const projects = [
   {
     title: "Oas Volleyball Alliance Messenger Assistant",
     description:
-      "Problem: Players and parents kept asking about the training schedule, how to join, what to bring, and age requirements.\n\nWhat I built: A Messenger assistant that replies automatically, logs each conversation, and messages the owner on Telegram when it cannot answer.\n\nResult: Still in use, saving about an hour a day.",
+      "Problem: Players and parents kept asking about the training schedule, how to join, what to bring, and age requirements.\n\nWhat I built: A Messenger assistant that replies automatically, logs each conversation, and messages the owner on Telegram when it cannot answer.\n\nResult: Players and parents get quick answers about training, making it easier to join and less likely that interest goes cold. Saves about an hour a day.",
     TechStack: [
       { name: "Make.com", icon: "assets/images/make-color.webp" },
       { name: "Messenger", icon: "assets/images/messenger.svg" },
@@ -80,7 +80,7 @@ const projects = [
   {
     title: "AI Calendar Assistant with Memory (Telegram)",
     description:
-      "Problem: Adding, changing, and removing events meant editing the calendar by hand.\n\nWhat I built: A Telegram assistant in n8n that understands plain-language commands, creates, updates, and deletes Google Calendar events, and remembers the conversation.\n\nResult: Available 24/7, with no manual calendar editing.",
+      "Problem: Adding, changing, and removing events meant editing the calendar by hand.\n\nWhat I built: A Telegram assistant in n8n that understands plain-language commands, creates, updates, and deletes Google Calendar events, and remembers the conversation.\n\nResult: Scheduling in Google Calendar is as simple as messaging a bot on Telegram, at any time of day.",
     TechStack: [
       { name: "n8n", icon: "assets/images/n8n-color.webp" },
       { name: "Telegram", icon: "assets/images/telegram.svg" },
@@ -95,7 +95,7 @@ const projects = [
   {
     title: "Budget-Aware Expense Tracker with Telegram, OpenAI & Google Sheets",
     description:
-      "Problem: Tracking spending against monthly budgets takes regular manual logging and totaling.\n\nWhat I built: Two Make.com scenarios. The first reads each Telegram message, uses OpenAI to identify the intent (add, delete, undo, set budget, status, help), and updates Google Sheets. The second emails a monthly HTML report.\n\nResult: Each reply shows spending against the budget, with flags at 80% and 100%.",
+      "Problem: Tracking spending against monthly budgets takes regular manual logging and totaling.\n\nWhat I built: Two Make.com scenarios. The first reads each Telegram message, uses OpenAI to identify the intent (add, delete, undo, set budget, status, help), and updates Google Sheets. The second emails a monthly HTML report.\n\nResult: Spending is monitored as it happens, with budget flags at 80% and 100%, a history in Google Sheets, and a monthly summary by email.",
     TechStack: [
       { name: "Make.com", icon: "assets/images/make-color.webp" },
       { name: "Telegram", icon: "assets/images/telegram.svg" },
@@ -114,7 +114,7 @@ const projects = [
   {
     title: "Messenger Food Order Assistant",
     description:
-      "Problem: A restaurant was replying to messages, listing orders, and totaling them by hand.\n\nWhat I built: An AI ordering assistant that reads Tagalog and Bikol messages, extracts items and quantities, checks business hours and inventory, records orders, and flags unclear ones to the owner on Telegram.\n\nResult: Still in use, saving an estimated 2–3 hours a day.",
+      "Problem: A restaurant was replying to messages, listing orders, and totaling them manually.\n\nWhat I built: An AI ordering assistant that reads Tagalog and Bikol messages, extracts items and quantities, checks business hours and inventory, records orders, and flags unclear ones to the owner on Telegram.\n\nResult: Order enquiries are answered in Messenger and listed automatically, so staff can focus on cooking and preparing orders, with a simple record to track them. Saves an estimated 2–3 hours a day.",
     TechStack: [
       { name: "n8n", icon: "assets/images/n8n-color.webp" },
       { name: "Messenger", icon: "assets/images/messenger.svg" },
@@ -136,7 +136,7 @@ const projects = [
   {
     title: "Instant Lead Response & AI Qualification System",
     description:
-      "Problem: New leads can go cold when nobody follows up quickly.\n\nWhat I built: A Zapier workflow that logs each Google Form lead in HubSpot and Google Sheets, scores it Hot, Warm, or Cold with AI, emails the lead, and alerts the team on Slack. A Hot lead still untouched after 2 hours is escalated.\n\nResult: Built and tested end to end. The final live run was limited by the free Zap task allowance.",
+      "Problem: New leads can go cold when nobody follows up quickly.\n\nWhat I built: A Zapier workflow that logs each Google Form lead in HubSpot and Google Sheets, scores it Hot, Warm, or Cold with AI, emails the lead, and alerts the team on Slack. A Hot lead still untouched after 2 hours is escalated.\n\nResult: Every new lead gets an immediate reply, and untouched Hot leads are escalated, so fewer opportunities go cold. Tested end to end; the final live run was limited by the free Zap task allowance.",
     TechStack: [
       { name: "Zapier", icon: "assets/images/zapier-icon-svgrepo-com.svg" },
       { name: "Google Forms", icon: "assets/images/google-forms.svg" },
@@ -160,7 +160,7 @@ const projects = [
   {
     title: "RAG Support Chatbot with Source Citations & Human Handoff",
     description:
-      "Problem: A support chatbot can make up answers when the information is not in the company's documents.\n\nWhat I built: A self-hosted n8n assistant (Docker, Gemini, Supabase) that answers only from documents in Google Drive, cites its sources, and emails the team when it cannot answer. I fixed 4x duplicated answers by merging the retrieved chunks.\n\nResult: 18/20 clean benchmark passes and 20/20 correct handoff flags. A working demo for a fictional company, built within free-tier AI limits.",
+      "Problem: Enquiries about a company that are not answered fast enough.\n\nWhat I built: A self-hosted n8n assistant (Docker, Gemini, Supabase) that answers only from documents in Google Drive, cites its sources, and emails the team when it cannot answer. I fixed 4x duplicated answers by merging the retrieved chunks.\n\nResult: A support chatbot that answers enquiries quickly using the company's own files, and hands off to the team when it cannot. In testing it scored 18/20 clean benchmark passes and 20/20 correct handoff flags (demo for a fictional company).",
     TechStack: [
       { name: "n8n", icon: "assets/images/n8n-color.webp" },
       { name: "Docker", icon: "assets/images/docker.svg" },
@@ -188,7 +188,7 @@ const projects = [
     {
     title: "Appointment Lifecycle Automation (GoHighLevel)",
     description:
-      "Problem: Missed appointments and leads that go cold after booking.\n\nWhat I built: Four GoHighLevel workflows with a five-stage pipeline covering confirmations, reminders 1 day and 1 hour ahead, no-shows, cancellations, follow-ups, and review requests.\n\nResult: Marking attendance in the calendar is the only manual step.",
+      "Problem: Missed appointments and leads that go cold after booking.\n\nWhat I built: Four GoHighLevel workflows with a five-stage pipeline covering confirmations, reminders 1 day and 1 hour ahead, no-shows, cancellations, follow-ups, and review requests.\n\nResult: Designed to reduce missed appointments and keep booked leads engaged, with reminders and follow-ups sent automatically. Marking attendance is the only manual step.",
     TechStack: [
       { name: "GoHighLevel Workflows", icon: "assets/images/gohighlevel-icon-dark-bg.jpg" },
       { name: "Calendars & Booking Forms", icon: "assets/images/gohighlevel-icon-dark-bg.jpg" },
