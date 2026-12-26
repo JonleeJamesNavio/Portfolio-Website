@@ -43,7 +43,7 @@ const projects = [
   {
     title: "Meta Ads to Monday.com Data Pipeline",
     description:
-      "A daily ETL pipeline that extracts Facebook/Meta ad campaign data via API, transforms it into calculated performance metrics, and loads it into live reports. Saves 5–8 staff hours weekly and removes manual data entry error.",
+      "Problem: Ad campaign results had to be collected and entered into reports by hand.\n\nWhat I built: A daily Make.com pipeline that pulls Meta Ads data through the API, calculates performance metrics, and loads them into live reports.\n\nResult: Saves 5–8 staff-hours a week and removes manual data entry.",
     TechStack: [
       { name: "Make.com", icon: "assets/images/make-color.webp" },
       { name: "Monday.com", icon: "assets/images/monday.svg" },
@@ -58,7 +58,7 @@ const projects = [
   {
     title: "Oas Volleyball Alliance Messenger Assistant",
     description:
-      "A Messenger assistant for Oas Volleyball Alliance, used mostly by players and parents asking about the training schedule, how to join, what to bring, and age requirements. It replies automatically, logs each conversation, and messages the owner on Telegram when it cannot answer. Still in use, saving about an hour a day.",
+      "Problem: Players and parents kept asking about the training schedule, how to join, what to bring, and age requirements.\n\nWhat I built: A Messenger assistant that replies automatically, logs each conversation, and messages the owner on Telegram when it cannot answer.\n\nResult: Still in use, saving about an hour a day.",
     TechStack: [
       { name: "Make.com", icon: "assets/images/make-color.webp" },
       { name: "Messenger", icon: "assets/images/messenger.svg" },
@@ -78,9 +78,9 @@ const projects = [
     ],
   },
   {
-    title: "AI Calendar Assistant with Memory (GPT-4o-mini + Telegram)",
+    title: "AI Calendar Assistant with Memory (Telegram)",
     description:
-      "Fully automated AI calendar assistant that understands natural language text commands, creates/updates/deletes Google Calendar events via Telegram, maintains conversation memory, and operates 24/7 with zero manual input.",
+      "Problem: Adding, changing, and removing events meant editing the calendar by hand.\n\nWhat I built: A Telegram assistant in n8n that understands plain-language commands, creates, updates, and deletes Google Calendar events, and remembers the conversation.\n\nResult: Available 24/7, with no manual calendar editing.",
     TechStack: [
       { name: "n8n", icon: "assets/images/n8n-color.webp" },
       { name: "Telegram", icon: "assets/images/telegram.svg" },
@@ -95,7 +95,7 @@ const projects = [
   {
     title: "Budget-Aware Expense Tracker with Telegram, OpenAI & Google Sheets",
     description:
-      "A chat-based expense and budget tracker built as two connected Make.com scenarios. Each Telegram message is classified by OpenAI into an intent (add, delete, undo, set budget, status, help) and routed to the matching flow, which updates Google Sheets and replies with spending against each bucket's monthly budget, flagging buckets at 80% and 100%. A second scenario runs monthly and compiles the previous month's totals and line items into an HTML email report.",
+      "Problem: Tracking spending against monthly budgets takes regular manual logging and totaling.\n\nWhat I built: Two Make.com scenarios. The first reads each Telegram message, uses OpenAI to identify the intent (add, delete, undo, set budget, status, help), and updates Google Sheets. The second emails a monthly HTML report.\n\nResult: Each reply shows spending against the budget, with flags at 80% and 100%.",
     TechStack: [
       { name: "Make.com", icon: "assets/images/make-color.webp" },
       { name: "Telegram", icon: "assets/images/telegram.svg" },
@@ -114,7 +114,7 @@ const projects = [
   {
     title: "Messenger Food Order Assistant",
     description:
-      "An AI ordering assistant for a restaurant. It reads Tagalog and Bikol messages, detects orders, extracts items and quantities, checks business hours and inventory, keeps order records, and flags unclear orders to the owner on Telegram. Still in use, saving an estimated 2–3 hours a day of manual replying, listing, and totaling.",
+      "Problem: A restaurant was replying to messages, listing orders, and totaling them by hand.\n\nWhat I built: An AI ordering assistant that reads Tagalog and Bikol messages, extracts items and quantities, checks business hours and inventory, records orders, and flags unclear ones to the owner on Telegram.\n\nResult: Still in use, saving an estimated 2–3 hours a day.",
     TechStack: [
       { name: "n8n", icon: "assets/images/n8n-color.webp" },
       { name: "Messenger", icon: "assets/images/messenger.svg" },
@@ -136,7 +136,7 @@ const projects = [
   {
     title: "Instant Lead Response & AI Qualification System",
     description:
-      "A Zapier workflow that starts the moment a prospect submits a Google Form. It logs the lead's details to HubSpot, then AI by Zapier qualifies the lead and scores it Hot, Warm, or Cold. The score is written back to the HubSpot record and a new row is added to a Google Sheets lead log. The lead gets an email thanking them for reaching out and confirming the team will review their details, and the team gets a Slack message with the full lead summary. If the lead is Hot, a second Slack alert flags it as a priority. After a 2-hour delay, the workflow searches HubSpot for the contact by email, and if the lead status is still New, meaning no one has touched it, it sends a Slack escalation that the Hot lead is untouched. Built and tested end to end; the final live run was limited by the free Zap task allowance.",
+      "Problem: New leads can go cold when nobody follows up quickly.\n\nWhat I built: A Zapier workflow that logs each Google Form lead in HubSpot and Google Sheets, scores it Hot, Warm, or Cold with AI, emails the lead, and alerts the team on Slack. A Hot lead still untouched after 2 hours is escalated.\n\nResult: Built and tested end to end. The final live run was limited by the free Zap task allowance.",
     TechStack: [
       { name: "Zapier", icon: "assets/images/zapier-icon-svgrepo-com.svg" },
       { name: "Google Forms", icon: "assets/images/google-forms.svg" },
@@ -160,7 +160,7 @@ const projects = [
   {
     title: "RAG Support Chatbot with Source Citations & Human Handoff",
     description:
-      "Demonstration build for a fictional company, self-hosted with n8n on Docker. A support assistant that answers only from a company's own documents and names the sources it used. When the answer is not in the documents, it says so and emails the team, with a daily cap and no repeat alerts for the same question. The PDF knowledge base in Google Drive keeps itself current: new and edited files are cleaned, split into question-and-answer chunks, embedded with Gemini, and stored in Supabase, while deleted files are removed on a schedule. Follow-up questions are rewritten into standalone queries, a backup model and a friendly fallback reply cover AI outages, and every chat is logged. Fixed 4x duplicated answers by merging the retrieved chunks. Built around a fictional company, Cera Automation Agency. Self-hosted on Docker and built within free-tier AI limits, so it runs as a working demonstration rather than a production service.",
+      "Problem: A support chatbot can make up answers when the information is not in the company's documents.\n\nWhat I built: A self-hosted n8n assistant (Docker, Gemini, Supabase) that answers only from documents in Google Drive, cites its sources, and emails the team when it cannot answer. I fixed 4x duplicated answers by merging the retrieved chunks.\n\nResult: 18/20 clean benchmark passes and 20/20 correct handoff flags. A working demo for a fictional company, built within free-tier AI limits.",
     TechStack: [
       { name: "n8n", icon: "assets/images/n8n-color.webp" },
       { name: "Docker", icon: "assets/images/docker.svg" },
@@ -188,7 +188,7 @@ const projects = [
     {
     title: "Appointment Lifecycle Automation (GoHighLevel)",
     description:
-      "Built in GoHighLevel to reduce no-shows and stop leads going cold after booking. When a lead books, they are tagged, added to a five-stage pipeline, and sent a confirmation email, then get reminders 1 day and 1 hour before the appointment. If they no-show, they get a reschedule email. If they show, they get a follow-up email and a review request. If they cancel, they get a rebooking email. The team is alerted on bookings, no-shows, and cancellations. Marking attendance in the calendar is the only manual step.",
+      "Problem: Missed appointments and leads that go cold after booking.\n\nWhat I built: Four GoHighLevel workflows with a five-stage pipeline covering confirmations, reminders 1 day and 1 hour ahead, no-shows, cancellations, follow-ups, and review requests.\n\nResult: Marking attendance in the calendar is the only manual step.",
     TechStack: [
       { name: "GoHighLevel Workflows", icon: "assets/images/gohighlevel-icon-dark-bg.jpg" },
       { name: "Calendars & Booking Forms", icon: "assets/images/gohighlevel-icon-dark-bg.jpg" },
@@ -217,14 +217,14 @@ let currentSlideIndex = 0;
 // "index" points into the projects array above (the modal uses it).
 // To add a project: add it to `projects`, then add one line here.
 const galleryItems = [
-  // Order: Meta Ads first, then GoHighLevel, then Make.com, then n8n (RAG first), then Zapier
+  // Order: n8n projects first (RAG leading), then the rest
+  { index: 6, client: "Personal Project", title: "RAG Support Chatbot with Source Citations & Human Handoff", blurb: "Answers only from company documents, cites its sources, and emails the team when it cannot answer." },
+  { index: 4, client: "Small Business Client", title: "Messenger Food Order Assistant", blurb: "Understands customer messages and manages orders end-to-end automatically." },
+  { index: 2, client: "Personal AI Calendar Assistant", title: "AI Calendar Assistant with Memory (Telegram)", blurb: "Creates, updates, and deletes calendar events via text commands." },
   { index: 0, client: "Music Marketing Agency Client", title: "Meta Ads to Monday.com Data Pipeline", blurb: "Daily ETL pipeline that extracts Meta Ads data and loads it into live reports." },
   { index: 7, client: "Personal Project", title: "Appointment Lifecycle Automation (GoHighLevel)", blurb: "Booking, reminders, no-show recovery, follow-up, and cancellations run by four GoHighLevel workflows." },
   { index: 3, client: "Personal Expense Tracker", title: "Budget-Aware Expense Tracker with Telegram, OpenAI & Google Sheets", blurb: "Chat-based expense logging with live budget tracking, undo and delete commands, and a monthly emailed report." },
   { index: 1, client: "Messenger Automation Workflow", title: "Oas Volleyball Alliance Messenger Assistant", blurb: "Automated autoreply workflow that logs messages and organizes conversation data." },
-  { index: 6, client: "Personal Project", title: "RAG Support Chatbot with Source Citations & Human Handoff", blurb: "Answers only from company documents, cites its sources, and emails the team when it cannot answer." },
-  { index: 2, client: "Personal AI Calendar Assistant", title: "AI Calendar Assistant with Memory (GPT-4o-mini + Telegram)", blurb: "Creates, updates, and deletes calendar events via text commands." },
-  { index: 4, client: "Small Business Client", title: "Messenger Food Order Assistant", blurb: "Understands customer messages and manages orders end-to-end automatically." },
   { index: 5, client: "Personal Project", title: "Instant Lead Response & AI Qualification System", blurb: "Google Form to HubSpot, with AI lead scoring, instant email, Slack alerts, and automated follow-up." },
 ];
 
@@ -447,6 +447,7 @@ function openModal(index) {
   document.getElementById("modalClient").textContent = gallery ? gallery.client : "";
   document.getElementById("modalTitle").textContent = project.title;
   document.getElementById("modalDescription").textContent = project.description;
+  document.getElementById("modalDescription").style.whiteSpace = "pre-line";
 
   // At a glance
   const glance = document.getElementById("modalGlance");
